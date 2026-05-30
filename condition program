@@ -1,0 +1,16 @@
+temp = int(input("Tell me the temp\n"))
+# if temp<=50:
+#     print("feels like rainy")
+#     print("Stay inside !!")
+# elif  temp >85:
+#      print("too hot outside")
+#      print("Stay inside !!")
+# else:
+#     print("Enjoy the outdoor activity!!")
+
+if temp <=50 or temp > 85:
+    print("Stay inside !!")
+else:
+    print("Enjoy the outdoor activity!!")
+
+
